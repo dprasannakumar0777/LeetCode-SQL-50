@@ -6,4 +6,4 @@ Documenting my daily progress through the **LeetCode SQL 50** Study Plan using *
 ### 1. Select
 | Problem No | Problem | Key Concepts | Solution |
 |---|---|---|---|
-| 1757 | Recyclable and Low Fat Products | `SELECT`, `WHERE`, `AND` | [SQL](01-Select/1757-recyclable-and-low-fat-products.sql) |
+| 1757 | Recyclable and Low Fat Products | `SELECT`, `WHERE`, `AND` | [SQL](1-Select/1757-recyclable-and-low-fat-products.sql) |
