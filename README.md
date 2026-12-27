@@ -1,2 +1,9 @@
 # LeetCode-SQL-50
-My solutions and Query notes for the LeetCode SQL 50 Study Plan (MS SQL Server)
+Documenting my daily progress through the **LeetCode SQL 50** Study Plan using **MS SQL Server** as part of my Data Analyst journey.
+
+## Progress Tracker
+
+### 1. Select
+| Problem No | Problem | Key Concepts | Solution |
+|---|---|---|---|
+| 1757 | Recyclable and Low Fat Products | `SELECT`, `WHERE`, `AND` | [SQL](01-Select/1757-recyclable-and-low-fat-products.sql) |
