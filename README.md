@@ -7,4 +7,4 @@ Documenting my daily progress through the **LeetCode SQL 50** Study Plan using *
 | Problem No | Problem | Key Concepts | Solution |
 |---|---|---|---|
 | 1757 | Recyclable and Low Fat Products | `SELECT`, `WHERE`, `AND` | [SQL](1-Select/1757-recyclable-and-low-fat-products.sql) |
-| 584 | Find Customer Referee | `SELECT`, `WHERE`, `OR`, `IS NULL` | [SQL](1-Select/584-Find-Customer-Referee.sql) |
+| 584 | Find Customer Referee | `SELECT`, `WHERE`, `OR`, `IS NULL` | [SQL](1-Select/584-Find-Customer-Referee) |
