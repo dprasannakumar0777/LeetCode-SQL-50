@@ -14,4 +14,4 @@ Documenting my daily progress through the **LeetCode SQL 50** Study Plan using *
 ### 2. Joins
 | Problem No | Problem | Key Concepts | Solution |
 |---|---|---|---|
-| 1378 | Replace employee ID with the Unique Identifier | `LEFT JOIN`, `ON` | [SQL](2-Joins/1378. Replace-Employee-ID-with-the-Unique-Identifier.sql) |
+| 1378 | Replace employee ID with the Unique Identifier | `LEFT JOIN`, `ON` | [SQL](2-Joins/1378-Replace-Employee-ID-with-the-Unique-Identifier.sql) |
